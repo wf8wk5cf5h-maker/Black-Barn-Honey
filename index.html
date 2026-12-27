@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21190f">
+  <meta name="description" content="Black Barn Honey — locally produced honey from Suffolk.">
+  <title>Black Barn Honey | Suffolk Honey</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Black Barn Honey home">
+      <span class="bee">✳</span><span>BLACK BARN<br><strong>HONEY</strong></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#honey">Our Honey</a><a href="#about">About</a><a href="#buy">Buy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BLACK BARN HONEY · SUFFOLK</p>
+        <h1>A little taste<br>of the countryside.</h1>
+        <p class="intro">Locally produced honey, carefully gathered and brought to you by Black Barn Honey.</p>
+        <a class="button button-gold" href="#honey">Discover our honey <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Black Barn Honey 454g jar"></div>
+    </section>
+
+    <section class="qualities" aria-label="Our values">
+      <div><span class="quality-icon">✿</span><h3>Local honey</h3><p>Produced in Suffolk</p></div>
+      <div><span class="quality-icon">♧</span><h3>One simple ingredient</h3><p>Honey, just as it should be</p></div>
+      <div><span class="quality-icon">⌂</span><h3>Small producer</h3><p>From Black Barn Honey</p></div>
+    </section>
+
+    <section class="product-section" id="honey">
+      <div class="section-heading">
+        <p class="eyebrow">STRAIGHT FROM THE HIVE</p>
+        <h2>Our honey</h2>
+        <p>A 454g jar of Black Barn Honey. Perfect for your breakfast table, baking or a thoughtful gift.</p>
+      </div>
+      <div class="product-card">
+        <img src="assets/black-barn-honey-jar.jpg" alt="Black Barn Honey 454g jar with golden honey">
+        <div class="product-info">
+          <p class="eyebrow">BLACK BARN HONEY</p>
+          <h3>454g jar</h3>
+          <p class="price">£6.00</p>
+          <p class="muted">Available to buy directly at the stall.</p>
+          <a class="button button-dark" href="#buy">How to buy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="buy-section" id="buy">
+      <p class="eyebrow">FIND US AT THE STALL</p>
+      <h2>Take a jar home.</h2>
+      <p>Choose how many jars you would like, then pay Danny directly at the stall by cash.</p>
+      <div class="quantity-panel">
+        <label for="quantity">Number of 454g jars</label>
+        <div class="quantity-controls">
+          <button type="button" id="minus" aria-label="Decrease quantity">−</button>
+          <input id="quantity" type="number" min="1" max="99" value="1" inputmode="numeric">
+          <button type="button" id="plus" aria-label="Increase quantity">+</button>
+        </div>
+        <p class="total-label">Total</p>
+        <p class="total" id="total" aria-live="polite">£6.00</p>
+        <div class="cash-note"><strong>Cash at the stall</strong><br>Payment is made directly to Danny when you collect your honey. Online card payments are not set up on this website.</div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">THE STORY BEHIND THE JAR</p>
+        <h2>About Black Barn Honey</h2>
+        <p>Black Barn Honey is a small honey business producing and selling honey locally in Suffolk. Every jar is an invitation to enjoy a little taste of the countryside.</p>
+      </div>
+      <img src="assets/black-barn-honey-jar.jpg" alt="A jar of Black Barn Honey">
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="bee">✳</span><span>BLACK BARN<br><strong>HONEY</strong></span></a>
+    <p>Locally produced honey · Suffolk, UK</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
