@@ -34,7 +34,7 @@ Apple Pay availability depends on SumUp's merchant, device, browser and checkout
 
 ## Upload to GitHub
 
-1. Download and unzip `black-barn-honey-website.zip`.
+1. Download and unzip `black-barn-honey-simple-payment.zip`.
 2. Open the extracted `black-barn-honey-website` folder.
 3. Upload the *contents* of that folder to the top level (root) of the `Black-Barn-Honey` repository. Do not upload the outer folder itself.
 4. Confirm `index.html`, `style.css`, `script.js`, `README.md`, and the `assets` folder are visible at repository root.
