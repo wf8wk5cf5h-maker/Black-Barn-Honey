@@ -6,32 +6,42 @@ A static, mobile-friendly website for Black Barn Honey, ready for GitHub Pages.
 
 - `index.html` — page content
 - `style.css` — layout and styling
-- `script.js` — jar quantity and total calculation
-- `assets/black-barn-honey-jar.jpg` — approved product photograph
-- `assets/favicon.png` — small bee-style site icon
+- `script.js` — jar quantity, total calculation and SumUp payment-link redirects
+- `assets/black-barn-honey-jar.jpg` — product photograph
+- `assets/favicon.png` — site icon
 
-## Current product setup
+## Product and payment setup
 
 - Product: 454g jar
 - Price: £6.00 per jar
-- Fulfilment: purchases at the stall
-- Payment: cash paid directly to Danny at the stall
+- Quantity selector: 1 to 5 jars
+- Payment: SumUp hosted payment links
+- Collection: at the stall
 
-**Important:** Online card payments are not connected or enabled. Do not advertise online checkout until a payment provider has been selected and its checkout has been configured and tested.
+The current SumUp links are linked to Amy's account for testing:
+
+| Jars | Amount | Payment link |
+|---:|---:|---|
+| 1 | £6 | https://pay.sumup.com/r/s/QW853FX8 |
+| 2 | £12 | https://pay.sumup.com/r/s/QZ607JPH |
+| 3 | £18 | https://pay.sumup.com/r/s/QP8EPR4U |
+| 4 | £24 | https://pay.sumup.com/r/s/Q94VISP2 |
+| 5 | £30 | https://pay.sumup.com/r/s/QW03UVOJ |
+
+**Important:** These links send payments to Amy's SumUp account. Before using the site for Black Barn Honey sales, create equivalent links in Danny's SumUp account and replace the URLs in `script.js`. Confirm the amount and description on each SumUp checkout page before publishing.
+
+Apple Pay availability depends on SumUp's merchant, device, browser and checkout eligibility. The website redirects to SumUp; it does not itself process or store card details.
 
 ## Upload to GitHub
 
 1. Download and unzip `black-barn-honey-website.zip`.
-2. Open the unzipped `black-barn-honey-website` folder.
-3. Upload the *contents* of that folder to the top level (root) of the `Black-Barn-Honey` GitHub repository. Do not upload the outer folder itself.
-4. Confirm that `index.html`, `style.css`, `script.js`, `README.md`, and the `assets` folder are visible at repository root.
+2. Open the extracted `black-barn-honey-website` folder.
+3. Upload the *contents* of that folder to the top level (root) of the `Black-Barn-Honey` repository. Do not upload the outer folder itself.
+4. Confirm `index.html`, `style.css`, `script.js`, `README.md`, and the `assets` folder are visible at repository root.
 5. Commit the changes to the `main` branch.
-6. In GitHub, open **Settings → Pages**. Set **Deploy from a branch**, branch **main**, folder **/(root)**, then save.
-7. Wait for GitHub Pages to publish, then open:
-   https://wf8wk5cf5h-maker.github.io/Black-Barn-Honey/
+6. GitHub Pages should redeploy automatically.
 
-Keep that URL as the destination for the QR code and NFC tag once the live page has been checked.
+Live site:
+https://wf8wk5cf5h-maker.github.io/Black-Barn-Honey/
 
-## Editing the price
-
-The price is currently set to £6 in `script.js`. If the price changes, update `pricePerJar` there and the displayed price in `index.html`.
+Keep this URL as the destination for the QR code and NFC tag.
